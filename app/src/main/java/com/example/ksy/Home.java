@@ -1,6 +1,7 @@
 package com.example.ksy;
 
 import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.EditText;
@@ -15,6 +16,7 @@ import androidx.core.view.WindowInsetsCompat;
 public class Home extends AppCompatActivity {
     private ImageView n, f, d, m, dr;
     private EditText e;
+    private ImageView buttonOpenBrowser;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -26,6 +28,7 @@ public class Home extends AppCompatActivity {
         d = (ImageView)findViewById(R.id.imageView22);
         m = (ImageView)findViewById(R.id.imageView18);
         dr = (ImageView)findViewById(R.id.imageView50);
+        buttonOpenBrowser = findViewById(R.id.imageButton);
         e = (EditText)findViewById(R.id.editTextText12);
 
         imageClick();
@@ -78,5 +81,15 @@ public class Home extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+        buttonOpenBrowser.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                openBrowser("https://afisha.ykt.ru/events/view?id=4478/?erid=2W5zFK5ifk4");
+            }
+        });
+    }
+    private void openBrowser(String url) {
+        Intent intent = new Intent(Intent.ACTION_VIEW, Uri.parse(url));
+        startActivity(intent);
     }
 }
