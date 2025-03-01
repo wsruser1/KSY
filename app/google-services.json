@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "993217071158",
+    "project_id": "ksy1-a9625",
+    "storage_bucket": "ksy1-a9625.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993217071158:android:09f0dae65b6107051eb097",
+        "android_client_info": {
+          "package_name": "com.example.ksy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFskh6IPf07JdT8jgCagmwZm9O6PPuThM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
