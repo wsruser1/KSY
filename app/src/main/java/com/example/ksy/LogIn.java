@@ -23,8 +23,8 @@ public class LogIn extends AppCompatActivity {
             return insets;
         });
     }
-    public void start(View v){
-        Intent intent = new Intent(LogIn.this, OnBoard.class);
+    public void start1(View v){
+        Intent intent = new Intent(LogIn.this, Code.class);
         startActivity(intent);
     }
 }

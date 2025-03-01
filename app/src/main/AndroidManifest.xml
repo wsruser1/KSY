@@ -6,12 +6,42 @@
         android:allowBackup="true"
         android:dataExtractionRules="@xml/data_extraction_rules"
         android:fullBackupContent="@xml/backup_rules"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@drawable/img_20"
         android:label="@string/app_name"
-        android:roundIcon="@mipmap/ic_launcher_round"
+        android:roundIcon="@drawable/img_20"
         android:supportsRtl="true"
         android:theme="@style/Theme.Ksy"
         tools:targetApi="31">
+        <activity
+            android:name=".Drug3"
+            android:exported="false" />
+        <activity
+            android:name=".Drug2"
+            android:exported="false" />
+        <activity
+            android:name=".Drug"
+            android:exported="false" />
+        <activity
+            android:name=".green"
+            android:exported="false" />
+        <activity
+            android:name=".Events"
+            android:exported="false" />
+        <activity
+            android:name=".Frends"
+            android:exported="false" />
+        <activity
+            android:name=".Films"
+            android:exported="false" />
+        <activity
+            android:name=".Password"
+            android:exported="false" />
+        <activity
+            android:name=".Code"
+            android:exported="false" />
+        <activity
+            android:name=".InputTupe"
+            android:exported="false" />
         <activity
             android:name=".Acaunt2"
             android:exported="false" />

@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:background="#E8FFD2"
+    android:layout_height="match_parent"
+    tools:context=".Frends">
+
+    <Button
+        android:id="@+id/button11"
+        android:layout_width="86dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/button"
+        android:fontFamily="@font/kanitmedium"
+        android:text="театры"
+        android:textColor="@color/green"
+        android:textFontWeight="700"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.674"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/button16"
+        android:layout_width="86dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/button"
+        android:fontFamily="@font/kanitmedium"
+        android:text="музеи"
+        android:textColor="@color/green"
+        android:textFontWeight="700"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.351"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/button17"
+        android:layout_width="86dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/button"
+        android:fontFamily="@font/kanitmedium"
+        android:text="все"
+        android:textColor="@color/green"
+        android:textFontWeight="700"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.026"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <Button
+        android:id="@+id/button18"
+        android:layout_width="86dp"
+        android:layout_height="25dp"
+        android:layout_marginTop="200dp"
+        android:background="@drawable/green"
+        android:fontFamily="@font/kanitmedium"
+        android:text="концерты"
+        android:textColor="@color/white"
+        android:textFontWeight="700"
+        android:textSize="12dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.993"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editTextText13"
+        android:layout_width="345dp"
+        android:layout_height="40dp"
+        android:layout_marginTop="58dp"
+        android:background="@drawable/button"
+        android:drawableEnd="@drawable/img_42"
+        android:ems="10"
+        android:fontFamily="@font/kanitmedium"
+        android:hint="поиск места..."
+        android:inputType="text"
+        android:padding="10dp"
+        android:textColor="@color/black"
+        android:textColorHint="#D7D7D7"
+        android:textFontWeight="700"
+        android:textSize="10dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.114" />
+
+    <ImageView
+        android:id="@+id/imageView47"
+        android:layout_width="376dp"
+        android:layout_height="106dp"
+        android:layout_marginTop="25dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_41" />
+
+    <ImageView
+        android:id="@+id/imageView48"
+        android:layout_width="414dp"
+        android:layout_height="226dp"
+        android:layout_marginTop="232dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_43" />
+
+    <ImageView
+        android:id="@+id/imageView49"
+        android:layout_width="399dp"
+        android:layout_height="223dp"
+        app:layout_constraintTop_toBottomOf="@+id/imageView48"
+        app:srcCompat="@drawable/img_44"
+        tools:layout_editor_absoluteX="0dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>
