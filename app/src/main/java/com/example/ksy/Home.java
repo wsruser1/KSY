@@ -14,7 +14,7 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class Home extends AppCompatActivity {
-    private ImageView n, f, d, m, dr;
+    private ImageView n, f, d, m, dr, chat, setting, travel;
     private EditText e;
     private ImageView buttonOpenBrowser;
 
@@ -23,11 +23,14 @@ public class Home extends AppCompatActivity {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_home);
-        n = (ImageView)findViewById(R.id.imageView25);
+        n = (ImageView)findViewById(R.id.imageView58);
         f = (ImageView)findViewById(R.id.imageView14);
         d = (ImageView)findViewById(R.id.imageView22);
         m = (ImageView)findViewById(R.id.imageView18);
         dr = (ImageView)findViewById(R.id.imageView50);
+        travel = (ImageView)findViewById(R.id.imageView19);
+        setting = (ImageView)findViewById(R.id.imageView59);
+        chat = (ImageView)findViewById(R.id.imageView57);
         buttonOpenBrowser = findViewById(R.id.imageButton);
         e = (EditText)findViewById(R.id.editTextText12);
 
@@ -85,6 +88,27 @@ public class Home extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 openBrowser("https://afisha.ykt.ru/events/view?id=4478/?erid=2W5zFK5ifk4");
+            }
+        });
+        setting.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(Home.this, Setting.class);
+                startActivity(intent);
+            }
+        });
+        chat.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(Home.this, Cart.class);
+                startActivity(intent);
+            }
+        });
+        travel.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(Home.this, Traveler.class);
+                startActivity(intent);
             }
         });
     }

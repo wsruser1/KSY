@@ -12,14 +12,18 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 public class OnBoard3 extends AppCompatActivity {
-    private ImageView n;
+    private ImageView acaunt, chat, home, frends, setting;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         EdgeToEdge.enable(this);
         setContentView(R.layout.activity_on_board3);
-        n = (ImageView)findViewById(R.id.imageView3);
+        home = (ImageView)findViewById(R.id.imageView80);
+        setting = (ImageView)findViewById(R.id.imageView81);
+        acaunt = (ImageView)findViewById(R.id.imageView82);
+        chat = (ImageView)findViewById(R.id.imageView83);
+        frends = (ImageView)findViewById(R.id.imageView84);
 
         imageClick();
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
@@ -29,10 +33,38 @@ public class OnBoard3 extends AppCompatActivity {
         });
     }
     public void imageClick () {
-        n.setOnClickListener(new View.OnClickListener() {
+        home.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View view) {
                 Intent intent = new Intent(OnBoard3.this, Home.class);
+                startActivity(intent);
+            }
+        });
+        setting.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(OnBoard3.this, Setting.class);
+                startActivity(intent);
+            }
+        });
+        chat.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(OnBoard3.this, Cart.class);
+                startActivity(intent);
+            }
+        });
+        acaunt.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(OnBoard3.this, Acaunt.class);
+                startActivity(intent);
+            }
+        });
+        frends.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View view) {
+                Intent intent = new Intent(OnBoard3.this, Drug.class);
                 startActivity(intent);
             }
         });

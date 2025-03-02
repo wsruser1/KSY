@@ -109,7 +109,6 @@
         android:layout_marginTop="600dp"
         android:background="@drawable/button"
         android:fontFamily="@font/kanitmedium"
-        android:onClick="start1"
         android:text="далее"
         android:textColor="@color/orange"
         android:textFontWeight="700"

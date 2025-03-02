@@ -8,6 +8,72 @@
     android:layout_height="match_parent"
     tools:context=".Frends">
 
+    <ImageView
+        android:id="@+id/imageView116"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="688dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_84" />
+
+    <ImageView
+        android:id="@+id/imageView117"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="728dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.498"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_56" />
+
+    <ImageView
+        android:id="@+id/imageView118"
+        android:layout_width="38dp"
+        android:layout_height="42dp"
+        android:layout_marginTop="728dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.892"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_57" />
+
+    <ImageView
+        android:id="@+id/imageView119"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="728dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.294"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_55" />
+
+    <ImageView
+        android:id="@+id/imageView120"
+        android:layout_width="30dp"
+        android:layout_height="30dp"
+        android:layout_marginTop="728dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.088"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_19" />
+
+    <ImageView
+        android:id="@+id/imageView121"
+        android:layout_width="28dp"
+        android:layout_height="33dp"
+        android:layout_marginTop="728dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.717"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_85" />
+
     <Button
         android:id="@+id/button11"
         android:layout_width="86dp"
