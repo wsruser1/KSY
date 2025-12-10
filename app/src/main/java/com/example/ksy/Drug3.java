@@ -28,7 +28,7 @@ public class Drug3 extends AppCompatActivity {
         startActivity(intent);
     }
     public void start2(View v){
-        Intent intent = new Intent(Drug3.this, Acaunt.class);
+        Intent intent = new Intent(Drug3.this, Zapros.class);
         startActivity(intent);
     }
 }
